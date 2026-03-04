@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Unblocked Games</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #111;
+      color: white;
+    }
+    iframe {
+      width: 80%;
+      height: 500px;
+      border: none;
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎮 My Unblocked Games</h1>
+
+<button onclick="loadGame('https://examplegame.com')">
+  Play Game
+</button>
+
+<iframe id="gameFrame"></iframe>
+
+<script>
+function loadGame(url) {
+  document.getElementById("gameFrame").src = url;
+}
+</script>
+
+</body>
+</html>
